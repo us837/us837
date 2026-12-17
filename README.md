@@ -34,8 +34,19 @@
 
 # Experience
 
-### **VeeFly Global Tech** | Software Developer - 1  
-*April 2025 – September 2026*  
+### **Hiking Circle** | Full Stack Developer  
+*Sep 2026 – OCt 2026*  
+
+- Developed and maintained responsive web applications, ensuring scalability and SEO performance.
+- Automated workflows and processes to improve efficiency and reduce manual effort.
+- Collaborated with product teams to create and refine product requirement documentation, aligning technical solutions with business goals.
+- Designed and deployed landing pages to support marketing campaigns, leveraging Framer for interactive and visually appealing designs.
+- Designed A/B testing framework for feature and product testing for vivid users.
+- Developed Automation tools and AI Agents for departments for smoother workflow.
+- Worked closely with cross-functional teams to deliver user-focused solutions on time and within scope.
+
+### **VeeFly Global Tech** | Software Developer  
+*April 2025 – Aug 2026*  
 
 - Developed and maintained responsive web applications, ensuring scalability and SEO performance.
 - Automated workflows and processes to improve efficiency and reduce manual effort.
@@ -48,7 +59,7 @@
 ---
 
 ### **Euphoria Integrated Solutions** | Product Developer  
-*Jan 2024 – Feb 2025*  
+*Aug 2023 – March 2025*  
 
 - Built and managed the company’s entire digital presence, including website development on WordPress and domain management.
 - Set up and optimized Google Ads campaigns, implemented Google Analytics and tracking systems to measure performance.
@@ -62,7 +73,7 @@
 
 ---
 
-### **Thinklance Ed-Tech** | Marketing (Organic Growth)  
+### **Thinklance Ed-Tech** | Web Development & Marketing (Organic Growth)  
 *March 2022 – July 2023*  
 
 - WordPress development of landing pages and the website. Tracked and maintained organic growth performance.
@@ -74,15 +85,6 @@
 - Created structured online class modules, improving learner experience, retention, and accessibility through clear instructional design.
 - Applied SEO techniques and strategies to optimize blogs and digital content, ensuring alignment with search engine best practices.
 - Utilized tools such as SEMrush, Google Analytics 4, and Ahrefs for keyword research, performance tracking, and data-driven content decisions.
-
----
-
-### **Cashify** | Content Moderator  
-*August 2023 – December 2023* *(Temporary Work: August – October)*  
-
-- Written (UI/UX) and updated product pages (Technical).
-- Performed SEO writing for long-tail keywords. Optimized old pages, conducted SEO audits, and handled technical SEO.
-- Worked on WordPress CMS as a contributor.
 
 ---
 
