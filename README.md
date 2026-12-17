@@ -37,13 +37,8 @@
 ### **Hiking Circle** | Full Stack Developer  
 *Sep 2026 – OCt 2026*  
 
-- Developed and maintained responsive web applications, ensuring scalability and SEO performance.
-- Automated workflows and processes to improve efficiency and reduce manual effort.
-- Collaborated with product teams to create and refine product requirement documentation, aligning technical solutions with business goals.
-- Designed and deployed landing pages to support marketing campaigns, leveraging Framer for interactive and visually appealing designs.
-- Designed A/B testing framework for feature and product testing for vivid users.
-- Developed Automation tools and AI Agents for departments for smoother workflow.
-- Worked closely with cross-functional teams to deliver user-focused solutions on time and within scope.
+- Full-stack website development travel website with Next.js, with MongoDB, and GCP tools with a focus on maintainable deployment and application performance.
+- Support technical SEO, performance marketing, and lead capture workflows for the client.
 
 ### **VeeFly Global Tech** | Software Developer  
 *April 2025 – Aug 2026*  
